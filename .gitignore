@@ -1,0 +1,5 @@
+/build/*.exe
+/build/*.png
+/build/*.ico
+/build/fixture-*/
+/Glide.exe
