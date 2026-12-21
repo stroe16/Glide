@@ -1,5 +1,11 @@
 # Glide
 
+**[Download Glide 1.2 for Windows 11 x64 (.exe)](https://github.com/stroe16/Glide/raw/refs/heads/main/dist/Glide.exe)**
+
+Save `Glide.exe` to a folder you want to keep and double-click it. No installation is required.
+
+SHA-256 `2E31E97237684F4718B3E46BAE589BF50BB07384C614A075D7157DCCB8D0D7E9`
+
 Glide is a portable Windows 11 x64 desktop app. Opening **Glide.exe** scans the PC without applying changes. Choose **Platinum → Apply Platinum** for the six extra categories plus your selected Tune-up settings. Use **Optimize PC** on the standard Tune-up screen for just the original plan.
 
 ## Platinum
